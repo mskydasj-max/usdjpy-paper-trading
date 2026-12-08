@@ -1,9 +1,15 @@
 {
-  "updated_at": "2026-12-07T23:52:42.881474+00:00",
-  "last_processed_bar": "2026-12-07T22:00:00+00:00",
+  "updated_at": "2026-12-08T23:54:55.504713+00:00",
+  "last_processed_bar": "2026-12-08T22:00:00+00:00",
   "cash_jpy": 99479.2,
   "realized_pnl_jpy": -520.8,
-  "position": null,
+  "position": {
+    "side": -1,
+    "entry": 160.777,
+    "sl": 160.95971226068824,
+    "tp": 160.50293160896763,
+    "opened": "2026-12-08T19:00:00+00:00"
+  },
   "trades": [
     {
       "opened": "2026-11-18T05:00:00+00:00",
@@ -26,8 +32,8 @@
   ],
   "trade_count": 2,
   "halted": false,
-  "latest_price": 160.354,
-  "ma50": 160.6106,
-  "ma200": 160.4627,
+  "latest_price": 160.721,
+  "ma50": 160.5664,
+  "ma200": 160.5859,
   "note": "Retrospective Dukascopy bid-only H1 paper simulation; 2-sen round-trip illustrative cost. No live orders, slippage or swap."
 }
