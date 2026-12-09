@@ -1,15 +1,9 @@
 {
-  "updated_at": "2026-12-08T23:54:55.504713+00:00",
-  "last_processed_bar": "2026-12-08T22:00:00+00:00",
-  "cash_jpy": 99479.2,
-  "realized_pnl_jpy": -520.8,
-  "position": {
-    "side": -1,
-    "entry": 160.777,
-    "sl": 160.95971226068824,
-    "tp": 160.50293160896763,
-    "opened": "2026-12-08T19:00:00+00:00"
-  },
+  "updated_at": "2026-12-09T23:56:35.131758+00:00",
+  "last_processed_bar": "2026-12-09T22:00:00+00:00",
+  "cash_jpy": 99530.59,
+  "realized_pnl_jpy": -469.41,
+  "position": null,
   "trades": [
     {
       "opened": "2026-11-18T05:00:00+00:00",
@@ -28,12 +22,30 @@
       "exit": 159.0336584159882,
       "pnl_jpy": -254.34,
       "reason": "stop"
+    },
+    {
+      "opened": "2026-12-08T19:00:00+00:00",
+      "closed": "2026-12-09T02:00:00+00:00",
+      "side": "SELL",
+      "entry": 160.777,
+      "exit": 160.95971226068824,
+      "pnl_jpy": -202.71,
+      "reason": "stop"
+    },
+    {
+      "opened": "2026-12-09T16:00:00+00:00",
+      "closed": "2026-12-09T19:00:00+00:00",
+      "side": "BUY",
+      "entry": 161.165,
+      "exit": 161.43909437713137,
+      "pnl_jpy": 254.09,
+      "reason": "target"
     }
   ],
-  "trade_count": 2,
+  "trade_count": 4,
   "halted": false,
-  "latest_price": 160.721,
-  "ma50": 160.5664,
-  "ma200": 160.5859,
+  "latest_price": 161.029,
+  "ma50": 160.8248,
+  "ma200": 160.751,
   "note": "Retrospective Dukascopy bid-only H1 paper simulation; 2-sen round-trip illustrative cost. No live orders, slippage or swap."
 }
