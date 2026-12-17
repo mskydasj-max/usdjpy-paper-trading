@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T23:27:23.397436+00:00",
-  "last_processed_bar": "2026-12-16T22:00:00+00:00",
+  "updated_at": "2026-12-17T23:28:03.231902+00:00",
+  "last_processed_bar": "2026-12-17T21:00:00+00:00",
   "cash_jpy": 99530.59,
   "realized_pnl_jpy": -469.41,
   "position": null,
@@ -44,8 +44,8 @@
   ],
   "trade_count": 4,
   "halted": false,
-  "latest_price": 162.226,
-  "ma50": 161.9373,
-  "ma200": 161.4751,
+  "latest_price": 161.515,
+  "ma50": 161.9209,
+  "ma200": 161.5736,
   "note": "Retrospective Dukascopy bid-only H1 paper simulation; 2-sen round-trip illustrative cost. No live orders, slippage or swap."
 }
