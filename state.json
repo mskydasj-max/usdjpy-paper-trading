@@ -1,10 +1,10 @@
 {
-  "cash": 99404.71773667124,
+  "cash": 99368.04635084531,
   "position": null,
-  "last_bar": "2026-12-25T01:00:00+00:00",
+  "last_bar": "2026-12-28T01:00:00+00:00",
   "halted": false,
-  "day": "2026-12-25",
-  "day_start": 99404.71773667124,
+  "day": "2026-12-28",
+  "day_start": 99368.04635084531,
   "blocked_day": false,
   "pending_exit": false,
   "trades": [
@@ -70,6 +70,15 @@
       "exit": 161.80283590702038,
       "pnl_jpy": -155.16,
       "reason": "stop"
+    },
+    {
+      "opened": "2026-12-27T23:00:00+00:00",
+      "closed": "2026-12-27T23:00:00+00:00",
+      "side": "BUY",
+      "entry": 161.873,
+      "exit": 161.85632861417406,
+      "pnl_jpy": -36.67,
+      "reason": "stop_same_bar"
     }
   ]
 }
