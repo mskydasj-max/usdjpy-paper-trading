@@ -1,9 +1,9 @@
 {
   "cash": 99368.04635084531,
   "position": null,
-  "last_bar": "2026-12-28T01:00:00+00:00",
+  "last_bar": "2026-12-29T03:00:00+00:00",
   "halted": false,
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "day_start": 99368.04635084531,
   "blocked_day": false,
   "pending_exit": false,
